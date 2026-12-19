@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.xls*
+*.csv
+*.json
+*.log
+.env*
+.venv/
+*.zip
+*.lnk
