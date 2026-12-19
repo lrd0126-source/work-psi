@@ -1,14 +1,8 @@
+# Python local runtime artifacts
 __pycache__/
 *.pyc
-*.xls*
-*.csv
-*.json
-*.log
-.env*
 .venv/
-*.zip
-*.lnk
 
-# 식세기 PSI 실행용 파일
-!/dishwasher/BOM_LIST1.xlsx
-!/dishwasher/XF_식세기PSI_양식.xlsx
+# Local credentials and OS shortcuts
+.env*
+*.lnk
